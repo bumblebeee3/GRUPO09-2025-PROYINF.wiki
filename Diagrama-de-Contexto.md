@@ -10,7 +10,7 @@
 
 ### Diagrama de Contexto
 
-![](https://imgur.com/a/KZLHc11)
+![](https://i.imgur.com/sSNxWpx.png)
 
 - El **Estudiante** interactúa con la **Plataforma PAES** para rendir ensayos y revisar resultados.
 - El **Docente** accede a la plataforma para crear ensayos, ver avances y generar informes.
