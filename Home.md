@@ -1,4 +1,4 @@
-# Wiki Grupo 04  Proyecto Plataforma Online para Ensayos PAES
+# Wiki Grupo 04 
 
 ### Los elementos trabajados son los siguientes:
  -  [Objetivos y criterios de éxito](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/Objetivos-y-Criterios-de-%C3%89xito)
