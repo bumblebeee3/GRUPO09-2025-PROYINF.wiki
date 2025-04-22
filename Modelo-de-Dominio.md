@@ -1,3 +1,3 @@
 ## Modelo de Dominio
 
-![Modelo de dominio](https://github.com/user-attachments/assets/9fae4c85-93df-4685-b180-3104070260d1)
+![Modelo de dominio](https://github.com/user-attachments/assets/1895fdf5-c293-47eb-b9e9-3fde4a18fc26)
