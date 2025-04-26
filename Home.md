@@ -7,6 +7,7 @@
 
  -  [Modelo de dominio](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/Modelo-de-Dominio)
 
+ -  [Diagramas de secuencias](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/Diagramas-de-secuencias)
 
 ---
 
