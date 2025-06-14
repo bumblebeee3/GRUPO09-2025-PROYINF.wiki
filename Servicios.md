@@ -1,14 +1,14 @@
-# 📘 Servicios - API de Ensayos PAES
+# Servicios - API de Ensayos PAES
 
-## 🎯 Contexto del Escenario
+## Contexto del Escenario
 
 En el contexto del prototipo desarrollado para la plataforma PAES, se busca permitir que estudiantes puedan practicar con ensayos personalizados creados por docentes. La API RESTful implementada permite gestionar usuarios, ensayos, preguntas y respuestas. Esta API es consumida directamente por la interfaz desarrollada en React.
 
 ---
 
-## 🔌 Servicios Disponibles (Endpoints API)
+##  Servicios Disponibles (Endpoints API)
 
-### 🔐 Autenticación y gestión de usuarios
+### Autenticación y gestión de usuarios
 
 | Método | Endpoint                  | Descripción                            | Uso en frontend           |
 |--------|---------------------------|----------------------------------------|---------------------------|
@@ -17,7 +17,7 @@ En el contexto del prototipo desarrollado para la plataforma PAES, se busca perm
 
 ---
 
-### 📝 Gestión de ensayos
+###  Gestión de ensayos
 
 | Método | Endpoint           | Descripción                     | Uso en frontend            |
 |--------|--------------------|---------------------------------|----------------------------|
@@ -26,7 +26,7 @@ En el contexto del prototipo desarrollado para la plataforma PAES, se busca perm
 
 ---
 
-### ❓ Gestión de preguntas
+###  Gestión de preguntas
 
 | Método | Endpoint                         | Descripción                                | Uso en frontend               |
 |--------|----------------------------------|--------------------------------------------|-------------------------------|
@@ -35,7 +35,7 @@ En el contexto del prototipo desarrollado para la plataforma PAES, se busca perm
 
 ---
 
-### ✅ Envío de respuestas y resultados
+###  Envío de respuestas y resultados
 
 | Método | Endpoint                                  | Descripción                          | Uso en frontend              |
 |--------|-------------------------------------------|--------------------------------------|------------------------------|
