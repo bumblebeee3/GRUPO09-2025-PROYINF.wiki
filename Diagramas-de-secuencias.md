@@ -20,6 +20,7 @@
  individual de un estudiante.**
 ## Diagrama de secuencia HU4
 
-![Diagrama de secuencia 4](https://github.com/user-attachments/assets/6d82cc54-a580-4513-9a37-30d947012f1c)
+![Diagrama de secuencia 4](https://github.com/user-attachments/assets/0563c745-1f73-4469-b8ea-5cb43a3cc84f)
+
 ()
 
