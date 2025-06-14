@@ -18,3 +18,7 @@
 
 ![Diagrama de secuencia 3](https://github.com/user-attachments/assets/58fc54ec-15c5-4913-9656-21ef12c5ff1c)
  individual de un estudiante.**
+
+![Diagrama de secuencia 4](https://github.com/user-attachments/assets/6d82cc54-a580-4513-9a37-30d947012f1c)
+()
+
