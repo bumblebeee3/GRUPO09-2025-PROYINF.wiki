@@ -9,7 +9,7 @@
 
 **Estudiante completa ensayo y recibe retroalimentación.**
 
-![Diagrama de secuencia 2](https://github.com/user-attachments/assets/546c529e-9169-4855-b1b5-f4e32bde0751)
+![Diagrama de secuencia 2](https://github.com/user-attachments/assets/d844b3c6-09fd-424d-9f47-47bcd902093c)
 
 
 ## Diagrama de secuencia HU3
