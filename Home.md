@@ -9,6 +9,8 @@
 
  -  [Diagramas de secuencias](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/Diagramas-de-secuencias)
 
+ -  [Servicios](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/Servicios)
+
 ---
 
 
