@@ -16,7 +16,8 @@
 ## Diagrama de secuencia HU3
 
 **Docente visualiza evolución.**
-![Diagrama de secuencia 3](https://github.com/user-attachments/assets/1ce417b0-7175-415b-9e44-ecfb1eaf8aee)
+![Diagrama de secuencia 3jpeg](https://github.com/user-attachments/assets/6e5a0598-adec-41d2-860a-8de094b93907)
+
 
  individual de un estudiante.**
 
