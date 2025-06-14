@@ -2,7 +2,8 @@
 
 **Autenticación exitosa y creación automática de perfil.**
 
-![Diagrama de secuencia](https://github.com/user-attachments/assets/3013f851-1b07-4113-bea9-438f7bb3e324)
+![Diagrama de secuencia 1](https://github.com/user-attachments/assets/31bfda3d-d17f-4e2a-81c0-3095090af214)
+
 
 
 ## Diagrama de secuencia HU2
