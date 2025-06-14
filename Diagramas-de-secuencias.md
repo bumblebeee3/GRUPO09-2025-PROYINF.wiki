@@ -23,5 +23,4 @@
 
 ## Diagrama de secuencia HU4
 **Docente edita una pregunta del banco de preguntas exitosamente**
-![Diagrama de secuencia 4](https://github.com/user-attachments/assets/88d8b870-8c3e-46b7-89dc-83e65bf71853)
-
+![Diagrama de secuencia 4jpeg](https://github.com/user-attachments/assets/34d1a7a8-df00-48a7-9e54-60a0533fa5f5)
