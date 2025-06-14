@@ -20,6 +20,6 @@
  individual de un estudiante.**
 
 ## Diagrama de secuencia HU4
-
+**Docente edita una pregunta del banco de preguntas exitosamente**
 ![Diagrama de secuencia 4](https://github.com/user-attachments/assets/88d8b870-8c3e-46b7-89dc-83e65bf71853)
 
