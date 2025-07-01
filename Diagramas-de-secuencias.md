@@ -24,3 +24,10 @@
 ## Diagrama de secuencia HU4
 **Docente edita una pregunta del banco de preguntas exitosamente**
 ![Diagrama de secuencia 4jpeg](https://github.com/user-attachments/assets/34d1a7a8-df00-48a7-9e54-60a0533fa5f5)
+
+## Diagrama de secuencia HU5
+
+**Docente accede al ultimo ensayo rendido por un alumno
+![Diagrama de secuencia](https://github.com/user-attachments/assets/1173c1e7-1cd2-4fb3-90e4-846131a41fcc)
+
+
