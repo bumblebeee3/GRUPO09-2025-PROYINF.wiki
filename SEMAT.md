@@ -196,7 +196,7 @@ Este mapeo inicial permite **evaluar el estado del proyecto bajo SEMAT** y sirve
 # Identificación de Alphas prioritarios
 En la evaluación realizada, se determinó que los Alphas más prioritarios para nuestro equipo son “Forma de Trabajo” y “Sistema de Software”, dado que ambos inciden directamente en la coordinación del equipo y en la construcción del producto final.
 
-## Forma de Trabajo:
+## Modo de Trabajo:
 Actualmente, nuestro equipo presenta una forma de trabajo que aún requiere consolidarse. La entrada de nuevos miembros y la salida de algunos integrantes han generado cierta inestabilidad en la dinámica de colaboración. Para alcanzar el siguiente estado en este Alpha, es necesario implementar medidas concretas como:
 
 - Definición de reglas claras de colaboración, que incluyan metodologías ágiles de trabajo (Scrum/Kanban) y reuniones periódicas de seguimiento.
