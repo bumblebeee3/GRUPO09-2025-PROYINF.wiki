@@ -6,5 +6,6 @@
 
 
 ### Hito 2
+- [Proceso descrito por el cliente](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 
 
