@@ -215,21 +215,3 @@ El avance del sistema de software es prioritario porque constituye el entregable
 En conclusión, al fortalecer la Forma de Trabajo, aseguramos un equipo cohesionado y eficiente; mientras que al priorizar el Sistema de Software, garantizamos la entrega de un producto que cumpla los objetivos del proyecto.
 
 ---
-
-# Riesgos Identificados
-A continuación, se presenta el principal riesgo detectado en el proyecto, evaluado según impacto, probabilidad y medidas de mitigación:
-- Riesgo:
-     - Discordancia del equipo por entrada de nuevos miembros y salida de integrantes previos.
-- Objetivo afectado:
-     - Coordinación de tareas, cumplimiento de plazos, calidad del producto.
-- Impacto:
-     - Alto
-- Probabilidad:
-     - Alta
-- Medidas de mitigación:
-     - Establecer objetivos claros como grupo.
-     - Dividir correctamente las tareas según capacidades.
-     - Monitorear constantemente el flujo de trabajo.
-     - Reuniones periódicas para retroalimentación.
-
-Este riesgo tiene una alta exposición ya que la combinación de impacto alto y probabilidad alta lo convierte en un factor crítico. Si no se mitiga, puede afectar de manera directa el avance del proyecto, la calidad del sistema de software y la cohesión del equipo.
