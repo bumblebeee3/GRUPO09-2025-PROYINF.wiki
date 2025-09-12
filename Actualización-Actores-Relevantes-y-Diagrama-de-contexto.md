@@ -15,11 +15,6 @@
   * Visualiza reportes detallados por estudiante o curso.
   * Sincroniza actividades con Google Classroom.
 
-* **Visualizador de Reportes (Directivos / Institución)**:
-
-  * Accede a informes globales e históricos.
-  * Consulta gráficos agregados (por tipo de pregunta, evolución histórica, porcentajes de acierto).
-
 * **Administrador del Sistema**:
 
   * Gestiona usuarios, roles y permisos.
@@ -58,10 +53,6 @@
   * Supervisa avances individuales y grupales.
   * Visualiza reportes y gráficos.
   * Sincroniza contenidos y actividades con Google Classroom.
-
-* **Visualizador de Reportes ↔ Plataforma PAES**
-
-  * Obtiene informes globales, históricos y gráficos de desempeño institucional.
 
 * **Administrador del Sistema ↔ Plataforma PAES**
 
