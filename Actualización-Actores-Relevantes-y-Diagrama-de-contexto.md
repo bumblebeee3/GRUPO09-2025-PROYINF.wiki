@@ -15,11 +15,10 @@
   * Visualiza reportes detallados por estudiante o curso.
   * Sincroniza actividades con Google Classroom.
 
-* **Administrador del Sistema**:
+* **Visualizador de Reportes (Directivos / Institución)**:
 
-  * Gestiona usuarios, roles y permisos.
-  * Administra contenido y configuración de la plataforma.
-  * Supervisa integraciones externas.
+  * Accede a informes globales e históricos.
+  * Consulta gráficos agregados (por tipo de pregunta, evolución histórica, porcentajes de acierto).
 
 * **API Institucional**:
 
@@ -54,10 +53,9 @@
   * Visualiza reportes y gráficos.
   * Sincroniza contenidos y actividades con Google Classroom.
 
-* **Administrador del Sistema ↔ Plataforma PAES**
+* **Visualizador de Reportes ↔ Plataforma PAES**
 
-  * Gestiona usuarios, roles, permisos y configuraciones.
-  * Supervisa integraciones con API Institucional, Google Classroom y Mineduc.
+  * Obtiene informes globales, históricos y gráficos de desempeño institucional.
 
 * **Plataforma PAES ↔ API Institucional**
 
@@ -70,6 +68,5 @@
 * **Plataforma PAES ↔ Plataforma de Datos Abierta del Mineduc**
 
   * Carga de resultados oficiales históricos para consolidación nacional.
-
 
 ---
