@@ -9,5 +9,6 @@
 - [Actualización: Objetivos y criterios de éxtio](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualizaci%C3%B3n-Objetivos-y-Criterios-de-%C3%A9xito)
 - [Proceso descrito por el cliente](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 - [Actualización: Modelo de dominio](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualizaci%C3%B3n-Modelo-de-Dominio)
+- [Actualización: Actores relevantes y diagrama de contexto](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualizaci%C3%B3n-Actores-Relevantes-y-Diagrama-de-contexto)
 
 
