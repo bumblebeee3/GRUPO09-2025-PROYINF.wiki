@@ -15,4 +15,6 @@
 
 - [Actualización: Actores relevantes y diagrama de contexto](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualizaci%C3%B3n-Actores-Relevantes-y-Diagrama-de-contexto)
 
+- [Actualización de HUs](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualización-de-HUs)
+
 
