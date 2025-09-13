@@ -19,4 +19,6 @@
 
 - [Escala de Story Points](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Escala-de-Story-Points)
 
+- [HU mayor prioridad](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/HU-con-mayor-prioridad)
+
 
