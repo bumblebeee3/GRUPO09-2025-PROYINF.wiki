@@ -17,4 +17,6 @@
 
 - [Actualización de HUs](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Actualización-de-HUs)
 
+- [Escala de Story Points](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Escala-de-Story-Points)
+
 
