@@ -21,4 +21,7 @@
 
 - [HU mayor prioridad](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/HU-con-mayor-prioridad)
 
+### Hito 3
+
+- [Entrega Hito 3]()
 
