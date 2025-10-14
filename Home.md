@@ -30,5 +30,5 @@
 
 ## Registro del trabajo realizado:
 
-- [Registros]()
+- [Registros](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Registro-del-trabajo-realizado)
 
