@@ -1,5 +1,6 @@
 # Wiki Grupo 09
 
+## Entrega Hitos
 ### Hito 1
  -  [Autoevaluación SEMAT](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/SEMAT)
 
@@ -24,4 +25,10 @@
 ### Hito 3
 
 - [Entrega Hito 3](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-3)
+
+---
+
+## Registro del trabajo realizado:
+
+- [Registros]()
 
