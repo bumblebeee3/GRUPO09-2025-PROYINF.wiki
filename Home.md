@@ -23,5 +23,5 @@
 
 ### Hito 3
 
-- [Entrega Hito 3]()
+- [Entrega Hito 3](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-3)
 
