@@ -31,42 +31,35 @@ Se seleccionaron **2 endpoints** del sistema, con **2 casos de prueba para cada 
 
 ---
 
-### Endpoint 1: `/api/tag-stats/:student_email[?subject=...]`
+### Endpoint 1: `GET /api/tag-stats/:student_email[?subject=...]`
 
 **Descripción:**  
-Devuelve el número de aciertos, errores y porcentaje de precisión (`accuracy`) por cada etiqueta o área temática de las preguntas que respondió un alumno.
-
-#### Clases de equivalencia
-- Alumno con datos válidos.
-- Alumno sin datos registrados.
-- Materia filtrada válida (`matematica`, `historia`, etc.) o sin filtro.
-
-#### Valores frontera
-- Etiquetas con 0 % o 100 % de acierto.
-- Un solo tag vs. varios tags.
+Devuelve, por etiqueta (tag), el número de aciertos (`correct`), errores (`wrong`), total (`total`) y la precisión (`accuracy`) del alumno.  
+> Nota: `accuracy` puede venir con decimales (redondeo a 2). Algunos valores numéricos pueden llegar como string; el oráculo de prueba castea a `int/float`.
 
 #### Caso E1.1 – Alumno con datos válidos
 | Elemento | Descripción |
-|-----------|-------------|
+|---|---|
 | **Entrada** | `student_email=test.alumno@example.com` y `subject=matematica` |
-| **Contexto** | El alumno ha respondido preguntas con etiquetas `algebra` y `geometria`. En algebra acertó todas, en geometria falló todas. |
-| **Salida esperada** | Lista con dos objetos: <br>• `algebra`: `{correct:1, wrong:0, total:1, accuracy:100}` <br>• `geometria`: `{correct:0, wrong:1, total:1, accuracy:0}` |
-| **Criterio de éxito** | Código 200 OK, respuesta tipo lista, valores de `accuracy` entre 0 y 100. |
+| **Contexto** | El alumno respondió preguntas con etiquetas `algebra` y `geometria`. En `algebra` acertó todas; en `geometria` falló todas. |
+| **Salida esperada** | Lista con 2 objetos: <br>• `algebra`: `{correct:1, wrong:0, total:1, accuracy≈100.00}` <br>• `geometria`: `{correct:0, wrong:1, total:1, accuracy≈0.00}` <br>*(Los numéricos pueden venir como string; el oráculo castea a int/float.)* |
+| **Criterio de éxito** | HTTP **200 OK**; respuesta tipo **lista**; `accuracy ∈ [0,100]` (tolerancia por redondeo). |
 
 #### Caso E1.2 – Alumno sin resultados en esa materia
 | Elemento | Descripción |
-|-----------|-------------|
+|---|---|
 | **Entrada** | `student_email=test.alumno@example.com` y `subject=historia` |
-| **Contexto** | No hay respuestas guardadas de historia para ese alumno. |
+| **Contexto** | No hay respuestas guardadas de `historia` para ese alumno. |
 | **Salida esperada** | Lista vacía `[]`. |
-| **Criterio de éxito** | Código 200 OK, respuesta vacía, sin errores. |
+| **Criterio de éxito** | HTTP **200 OK**; respuesta vacía; sin error. |
+
 
 ---
 
-### Endpoint 2: `/api/score-timeseries/:student_email`
+### Endpoint 2: `GET /api/score-timeseries/:student_email`
 
 **Descripción:**  
-Devuelve la evolución del puntaje del alumno a lo largo del tiempo. Cada punto representa un ensayo con su fecha y puntaje.
+Devuelve la evolución del puntaje del alumno en el tiempo. Cada elemento es `{created_at, subject, score}` y la lista se **ordena por `created_at` ascendente**.
 
 #### Clases de equivalencia
 - Alumno con ensayos registrados.
@@ -78,20 +71,19 @@ Devuelve la evolución del puntaje del alumno a lo largo del tiempo. Cada punto 
 
 #### Caso E2.1 – Alumno con dos ensayos
 | Elemento | Descripción |
-|-----------|-------------|
+|---|---|
 | **Entrada** | `student_email=test.alumno@example.com` |
-| **Contexto** | El alumno tiene dos ensayos en “matematica”: uno con 50 puntos y otro con 80 puntos. |
-| **Salida esperada** | Lista con 2 objetos `{created_at, subject, score}`, ordenados por fecha ascendente. |
-| **Criterio de éxito** | Código 200 OK, lista con al menos 2 elementos, puntajes ordenados correctamente. |
+| **Contexto** | Tiene dos ensayos en `matematica` con puntajes 50 y 80 en fechas distintas. |
+| **Salida esperada** | Lista con ≥2 objetos `{created_at, subject, score}`, **ordenados por `created_at` ascendente** (el primero es el más antiguo). |
+| **Criterio de éxito** | HTTP **200 OK**; lista con al menos 2 elementos para `matematica`; orden temporal correcto. |
 
 #### Caso E2.2 – Alumno sin ensayos
 | Elemento | Descripción |
-|-----------|-------------|
+|---|---|
 | **Entrada** | `student_email=no.data@example.com` |
 | **Contexto** | Alumno inexistente o sin ensayos guardados. |
 | **Salida esperada** | `[]` |
-| **Criterio de éxito** | Código 200 OK, respuesta vacía, sin errores. |
-
+| **Criterio de éxito** | HTTP **200 OK**; respuesta vacía; sin error. |
 ---
 
 ### Observaciones generales
@@ -103,3 +95,34 @@ Devuelve la evolución del puntaje del alumno a lo largo del tiempo. Cada punto 
 - Las capturas de los resultados de las pruebas se guardarán en la carpeta `tests/` del repositorio.
 
 ---
+
+## Cómo ejecutar las pruebas (tests)
+
+> Requisitos previos:
+> - Backend corriendo en `http://localhost:5000` (o define `API_BASE_URL`).
+> - Base de datos accesible (PostgreSQL del proyecto).
+> - Python 3.8+ instalado.
+
+### 1) Levantar el backend
+  ```bash
+  cd backend
+  npm install
+  cd ..
+  docker compose up -d --build
+  ```
+### 2) Preparar el entorno de pruebas}
+  ```bash
+  cd tests
+  .venv\Scripts\activate #Windows
+  pip install -r requirements.txt
+  ```
+### 3) Ejecutar
+  ```bash
+  python -m unittest -v
+
+  ```
+---
+
+ ## (Código desarrollado)[]
+
+
