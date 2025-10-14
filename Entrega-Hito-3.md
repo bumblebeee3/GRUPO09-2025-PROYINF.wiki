@@ -123,6 +123,10 @@ Devuelve la evolución del puntaje del alumno en el tiempo. Cada elemento es `{c
   ```
 ---
 
- ## (Código desarrollado)[]
+ ## Código desarrollado
+[Tests (código fuente)](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/tree/main/tests)
 
+---
 
+## Resultado de las pruebas
+![](https://github.com/user-attachments/assets/e2adf7b8-0ddf-41fe-bcf7-a52b2bcfa6fc)
