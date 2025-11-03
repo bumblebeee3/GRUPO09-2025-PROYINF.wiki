@@ -28,7 +28,7 @@
 
 ### Hito 4
 
-- [Entrega Hito 4]()
+- [Entrega Hito 4](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-4)
 
 ---
 
