@@ -1,4 +1,4 @@
-# Análisis de Calidad y Arquitectura - Plataforma PAES
+# Análisis de Calidad y Arquitectura
 
 ## 1. Concerns Clave del Cliente y su Impacto
 
