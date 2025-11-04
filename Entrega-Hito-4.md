@@ -3,12 +3,16 @@
 ## 1. Concerns Clave del Cliente y su Impacto
 
 ### 1.1 Integración con Sistemas Externos
-**Descripción:** La plataforma requiere conexión segura y eficiente con Google Classroom para sincronización automática de cursos y alumnos, además de la futura integración con servicios del Mineduc para carga de datos históricos.
+**Descripción:** La plataforma actualmente incluye una **simulación interna** de integración con Google Classroom.  
+Esta funcionalidad reproduce el flujo de sincronización de cursos, alumnos y asignaciones mediante endpoints propios del sistema, sin conectarse a la API oficial de Google (ya que el equipo no dispone de credenciales válidas).  
+El propósito de esta simulación es preparar la arquitectura para una futura integración real, evaluando la interoperabilidad y extensibilidad del sistema.
 
 **Impacto en Atributos de Calidad:**
-- **Interoperabilidad:** Necesidad de implementar APIs REST estándar y protocolos de autenticación OAuth 2.0
-- **Seguridad:** Manejo seguro de tokens de acceso y datos sensibles de usuarios
-- **Disponibilidad:** Dependencia crítica de servicios externos que pueden afectar funcionalidades principales
+
+- **Interoperabilidad:** implementación de APIs REST que imitan la estructura de la API de Google Classroom.  
+- **Modificabilidad:** arquitectura modular lista para reemplazar la simulación por una conexión real con mínimos cambios estructurales.  
+- **Seguridad:** en una futura integración real se deberá incorporar autenticación OAuth 2.0 para proteger credenciales y datos de usuario.  
+- **Disponibilidad:** la futura dependencia de servicios externos podría afectar la estabilidad del sistema si no se implementan mecanismos de tolerancia a fallos.
 
 ### 1.2 Generación de Reportes y Gráficos Interactivos
 **Descripción:** Requerimiento de procesar y visualizar información por etiquetas y preguntas específicas para identificación de patrones, brechas y oportunidades de mejora.
@@ -35,7 +39,7 @@
 - **Componentes reutilizables** en React JS para gráficos y visualizaciones
 
 ### 2.2 Estrategias de Implementación
-- **Sincronización asíncrona** con Google Classroom para no bloquear la interfaz de usuario
+-  **Simulación asíncrona** de la integración con Classroom para no bloquear la interfaz de usuario.
 - **Procesamiento por lotes** para la generación de reportes complejos
 - **Almacenamiento en caché** de datos frecuentemente consultados en reportes
 
@@ -43,7 +47,7 @@
 
 | Concern | Estado | Observaciones y Mejoras Requeridas |
 |---------|--------|-----------------------------------|
-| Integración Google Classroom | Implementado | Funcionalidad validada, sincronización automática operativa |
+| Integración Google Classroom | Simulada – validada internamente | Flujo de sincronización de cursos y alumnos funcional; preparado para futura integración real mediante OAuth 2.0. |
 | Generación de reportes y gráficos | Implementado | Pruebas exitosas, endpoints funcionando correctamente |
 | Carga datos históricos Mineduc | Pendiente | Requiere diseño de ETL para importación y normalización |
 | Prácticas libres por etiquetas | Pendiente | Necesita diseño de motor de selección y interfaz de filtrado |
@@ -66,7 +70,7 @@
 - Crecimiento no controlado del volumen de datos históricos
 
 **Medio Impacto:**
-- Dependencia de disponibilidad de Google Classroom API
+- Necesidad de ajustar la simulación al estándar de la API real cuando se disponga de credenciales
 - Mantenibilidad del código de visualizaciones ante nuevos requerimientos
 - Performance de consultas analíticas complejas
 
@@ -89,4 +93,4 @@
 
 ---
 
-**Estado actual:** Arquitectura funcional para integración con Google Classroom y generación de reportes, requiere planificación para incorporar datos históricos y sistema de prácticas libres. La base tecnológica (Docker, React, Node.js, PostgreSQL) proporciona buena base para evolución futura.
+**Estado actual:** Arquitectura funcional y estable, con una integración simulada a Google Classroom y generación de reportes plenamente operativa, requiere planificación para incorporar datos históricos y sistema de prácticas libres. La base tecnológica (Docker, React, Node.js, PostgreSQL) proporciona buena base para evolución futura.
