@@ -94,3 +94,86 @@ El propósito de esta simulación es preparar la arquitectura para una futura in
 ---
 
 **Estado actual:** Arquitectura funcional y estable, con una integración simulada a Google Classroom y generación de reportes plenamente operativa, requiere planificación para incorporar datos históricos y sistema de prácticas libres. La base tecnológica (Docker, React, Node.js, PostgreSQL) proporciona buena base para evolución futura.
+
+---
+
+# Iteración de Historias de Usuario – Hito 4
+
+## 1. Evaluación General del Desarrollo
+
+En los Hitos 2 y 3 se implementaron y probaron las Historias de Usuario correspondientes a la visualización de resultados de los alumnos mediante gráficos interactivos y la simulación de integración con Google Classroom para la gestión de cursos y ensayos.  
+Ambas funcionalidades se encuentran documentadas en los **issues** del repositorio, junto con sus tareas y commits asociados.
+
+Durante el Hito 3 se ejecutaron pruebas unitarias sobre los endpoints del backend, las cuales confirmaron que:
+
+- Los endpoints `/api/tag-stats/:student_email` y `/api/score-timeseries/:student_email` funcionan correctamente y devuelven datos consistentes.  
+- La base de datos responde adecuadamente, sin errores de integridad o fallos en las relaciones entre tablas (`results`, `results_detail`, `student_exams`).  
+- La simulación de sincronización con Classroom (rutas `/api/internal-courses`, `/import-students`, `/assign`) opera sin errores y mantiene la integridad de los datos importados.
+
+Los resultados fueron **satisfactorios**, y la evaluación de arquitectura del punto anterior demostró que la solución cumple los principales atributos de calidad priorizados: **modularidad, rendimiento, usabilidad e interoperabilidad**.  
+Por tanto, el foco de esta iteración no es corregir errores, sino **optimizar detalles técnicos y mejorar la mantenibilidad y robustez del sistema**.
+
+---
+
+## 2. Modificaciones de Artefactos y Código
+
+Tras la revisión de arquitectura y los resultados de pruebas, se realizaron pequeños ajustes en el código y la documentación, con el objetivo de reforzar la calidad del software sin alterar su comportamiento funcional.
+
+| Componente / Archivo | Modificación Realizada | Rationale (Justificación) |
+|-----------------------|-----------------------|---------------------------|
+| **Frontend – `ResultadosGraficos.js`** | Se agregó manejo de errores (`try/catch`) en las llamadas `fetch` a los endpoints de resultados. | Permitir una respuesta controlada en caso de que la API no devuelva datos o haya demoras en el servidor (**confiabilidad**). |
+| **Frontend – `ResultadosGraficos.js`** | Se añadió un mensaje informativo cuando el alumno no tiene resultados disponibles. | Mejorar la **usabilidad** y entregar feedback visual al usuario final. |
+| **Frontend – `InternalClassroom.js`** | Se actualizaron los comentarios y textos de la interfaz para aclarar que la integración con Google Classroom es **simulada**. | Evitar confusiones sobre el alcance real del sistema y mantener la **transparencia funcional**. |
+| **Backend – `server.js`** | Se documentaron las secciones relacionadas con la simulación (`/api/internal-courses`, `/import-students`, `/assign`) indicando que no hay conexión con la API real. | Mejorar la **mantenibilidad** y facilitar futuras integraciones reales con Google Classroom. |
+| **Backend – `server.js`** | Se agregó validación adicional en el endpoint `/api/internal-courses/:id/import-students` para prevenir la duplicación de alumnos. | Refuerza la **integridad de datos** y previene errores en cursos con listas grandes. |
+| **Backend – `db.js`** | Se revisaron índices e integridad referencial (sin cambios funcionales). | Verificar consistencia estructural de la base de datos y mantener el **rendimiento** en consultas analíticas. |
+
+> *Nota:* No fue necesario modificar la estructura de las tablas ni la lógica de negocio general, ya que los componentes cumplen correctamente sus objetivos y responden de acuerdo con las pruebas realizadas.
+
+---
+
+## 3. Incorporación de Nuevas Versiones
+
+Las modificaciones descritas se integraron en nuevas versiones de la plataforma, registradas en los commits y **issues correspondientes del repositorio**.
+
+- **Frontend actualizado:**  
+  - El componente `ResultadosGraficos.js` incluye manejo de errores y mensajes de estado.  
+  - Se revisaron los estilos y textos del módulo de simulación (`InternalClassroom.js`).  
+
+- **Backend actualizado:**  
+  - `server.js` documentado con etiquetas de simulación.  
+  - Validaciones adicionales en importación de alumnos.  
+
+- **Base de datos:**  
+  - Estructura validada sin cambios.  
+
+Estas actualizaciones fueron **verificadas en entorno local (Docker)**, confirmando su correcto funcionamiento y compatibilidad con la versión previa de la base de datos.  
+No se registraron regresiones ni conflictos con el código existente.
+
+---
+
+## 4. Rationale General
+
+Las decisiones de esta iteración se justifican desde una perspectiva arquitectónica y de calidad:
+
+- **Mantenibilidad:** documentar el código y modularizar las funciones evita errores futuros y facilita integraciones reales.  
+- **Confiabilidad:** el manejo de errores en las peticiones garantiza que el usuario no experimente fallos inesperados en la interfaz.  
+- **Usabilidad:** mostrar mensajes claros mejora la experiencia de los alumnos y docentes.  
+- **Escalabilidad:** mantener los endpoints independientes permite integrar fácilmente nuevas materias, métricas o fuentes de datos.
+
+---
+
+## 5. Conclusión de la Iteración
+
+El sistema mantiene un **estado funcional estable**, con mejoras incrementales que refuerzan su calidad sin modificar su estructura principal.  
+Las pruebas del Hito 3 y la evaluación arquitectónica confirman que la arquitectura actual —basada en **React, Node.js, Express y PostgreSQL**— cumple con los objetivos del cliente y está preparada para escalar en etapas futuras.
+
+Con esta iteración se logra:
+- Consolidar la arquitectura implementada.  
+- Aumentar la robustez y mantenibilidad del código.  
+- Dejar la plataforma lista para incorporar nuevas funcionalidades en los próximos hitos (por ejemplo, integración real con Google Classroom o carga de datos históricos).
+
+**Estado final:**  
+- Plataforma operativa, con nuevas versiones integradas y documentadas.  
+- Sin errores funcionales ni fallas detectadas en pruebas.  
+- Mejoras aplicadas enfocadas en calidad, rendimiento y mantenibilidad.
