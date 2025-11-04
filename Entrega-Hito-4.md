@@ -134,7 +134,7 @@ Tras la revisión de arquitectura y los resultados de pruebas, se realizaron peq
 
 ## 3. Incorporación de Nuevas Versiones
 
-Las modificaciones descritas se integraron en nuevas versiones de la plataforma, registradas en los commits y **issues correspondientes del repositorio**.
+Las modificaciones descritas se integraron en nuevas versiones de la plataforma, registradas en los commits correspondientes del [respositorio](https://github.com/frkalejandro/GRUPO09-2025-PROYINF).
 
 - **Frontend actualizado:**  
   - El componente `ResultadosGraficos.js` incluye manejo de errores y mensajes de estado.  
