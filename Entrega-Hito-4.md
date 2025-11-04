@@ -102,7 +102,7 @@ El propósito de esta simulación es preparar la arquitectura para una futura in
 ## 1. Evaluación General del Desarrollo
 
 En los Hitos 2 y 3 se implementaron y probaron las Historias de Usuario correspondientes a la visualización de resultados de los alumnos mediante gráficos interactivos y la simulación de integración con Google Classroom para la gestión de cursos y ensayos.  
-Ambas funcionalidades se encuentran documentadas en los **issues** del repositorio, junto con sus tareas y commits asociados.
+Ambas funcionalidades se encuentran documentadas en los **issues** del repositorio, junto con sus tareas y commits asociados ([HU Hito 2](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/issues/11), [HU Hito 3](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/issues/10)).
 
 Durante el Hito 3 se ejecutaron pruebas unitarias sobre los endpoints del backend, las cuales confirmaron que:
 
@@ -177,3 +177,7 @@ Con esta iteración se logra:
 - Plataforma operativa, con nuevas versiones integradas y documentadas.  
 - Sin errores funcionales ni fallas detectadas en pruebas.  
 - Mejoras aplicadas enfocadas en calidad, rendimiento y mantenibilidad.
+
+# Actualización del trabajo realizado durante el hito:
+
+[Registros del trabajo realizado](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Registro-del-trabajo-realizado)
