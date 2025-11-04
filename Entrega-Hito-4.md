@@ -97,7 +97,7 @@ El propósito de esta simulación es preparar la arquitectura para una futura in
 
 ---
 
-# Iteración de Historias de Usuario – Hito 4
+# Iteración de Historias de Usuario
 
 ## 1. Evaluación General del Desarrollo
 
