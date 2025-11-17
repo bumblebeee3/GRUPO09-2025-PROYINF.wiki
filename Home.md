@@ -2,9 +2,7 @@
 
 ## Entrega Hitos
 ### Hito 1
- -  [Autoevaluación SEMAT](https://github.com/frkalejandro/GRUPO04-2025-PROYINF/wiki/SEMAT)
-
- - [Riesgos identificados](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Riesgos-identificados)
+ -  [Entrega Hito 1](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-1)
 
 
 ### Hito 2
