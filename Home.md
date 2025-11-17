@@ -30,6 +30,10 @@
 
 - [Entrega Hito 4](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-4)
 
+### Hito 5
+
+- [Entrega Hito 5](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki/Entrega-Hito-4)
+
 ---
 
 ## Registro del trabajo realizado:
