@@ -8,7 +8,7 @@ En esta sección definimos una nueva escala de Story Points tal como se pedía, 
 
 ### Inspección de nuestro código mediante la herramienta de SonarQube
 
-En esta sección se trabajó con la herramienta de inspección SonarQube, detectando Quality Issues en nuestro código los cuales tuvimos que trabajar y solucionar. [Ver](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki)
+En esta sección se trabajó con la herramienta de inspección SonarQube, detectando Quality Issues en nuestro código los cuales tuvimos que trabajar y solucionar. [Ver](https://github.com/bumblebeee3/GRUPO09-2025-PROYINF/wiki/Inspecci%C3%B3n-SonarQube)
 
 ---
 
