@@ -1,29 +1,38 @@
 ## Resultados de la inspección
 
-Luego de realizar la inspección usando Sonarqube obtuvimos el siguiente resultado respecto a la calidad de nuestro proyecto:
+Para este hito se configuró una inspección automática utilizando SonarCloud junto a GitHub Actions, permitiendo analizar la calidad del código del proyecto en cada push a la rama principal.
+La sección seleccionada para la inspección fue el frontend completo, ya que contiene la lógica interactiva, navegación, login, vistas y la mayor parte de los componentes React que estructuran la aplicación.
+
+La ejecución de la inspección fue correcta y SonarCloud generó el siguiente análisis general del proyecto:
 
 ![alt](https://github.com/user-attachments/assets/220be3db-c11f-49bc-87b3-0c8f80015bc7)
 
-Estos números reflejan que, aunque el proyecto no presenta vulnerabilidades de seguridad ni problemas graves de duplicación o estructura, sí contiene issues de confiabilidad y mantenibilidad que podrían generar errores en tiempo de ejecución o dificultar el mantenimiento futuro del código.
+Este análisis inicial evidenció que, aunque el proyecto no presenta problemas de seguridad, sí contiene issues significativos en las áreas de Reliability y Maintainability, los cuales fueron seleccionados para su revisión y corrección.
 
-En particular, los 39 issues de Reliability se deben principalmente a problemas como variables no definidas, props sin validar, o funciones utilizadas incorrectamente en componentes React. Por otra parte, los issues de Maintainability (69 en total) corresponden mayoritariamente a variables no usadas, código redundante y pequeñas inconsistencias típicas del trabajo incremental.
+## Documentación y versionamiento de resultados de inspección
+
+Todos los archivos y capturas utilizados en este hito están almacenados en: 
+
+[/inspections/](url)
+
+A continuación se describen los dos quality issues seleccionados, junto a su captura, severidad y explicación.
 
 ### Quality Issue 1 — Falta de validación del prop volver en AlumnosPage.js
 
+**Archivo**: frontend/src/AlumnosPage.js
+**Severidad**: Major
+**Categoría**: Reliability / Maintainability
 
-Reporte de SonarCloud:
-
-```
-'volver' is missing in props validation
-
-```
+SonarQube detectó que el componente recibe el prop volver sin validar su tipo mediante PropTypes.
+El mensaje reportado fue:
 
 <img width="743" height="267" alt="image" src="https://github.com/user-attachments/assets/89ba36b6-bba7-47c3-ae0e-395199bc931c" />
 <img width="1039" height="629" alt="image" src="https://github.com/user-attachments/assets/c63a0011-5af3-4ce5-8ae1-e4adc28271ae" />
 
-SonarQube detectó que el componente AlumnosPage.js recibe un callback externo (volver) sin validar su tipo mediante PropTypes. Esto podría derivar en un error de ejecución si el prop no es una función válida.
+Este prop controla la navegación entre pantallas; si no se pasa correctamente, un llamado como volver() provocaría un error en tiempo de ejecución, afectando la confiabilidad del sistema.
 
-### Quality Issue 2 — Complejidad Cognitiva elevada en la función App() (Maintainability)
+
+## Quality Issue 2 — Complejidad Cognitiva elevada en la función App() (Maintainability)
 
 SonarQube identificó un segundo quality issue crítico en el archivo frontend/src/App.js, indicando que la función principal del componente excede el límite recomendado de complejidad cognitiva. El mensaje entregado por la herramienta fue:
 
