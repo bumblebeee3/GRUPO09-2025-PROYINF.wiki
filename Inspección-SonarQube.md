@@ -21,7 +21,7 @@ A continuación se describen los dos quality issues seleccionados, junto a su ca
 
 **Archivo:** frontend/src/AlumnosPage.js
 
-**Severidad:** Major
+**Severidad:** Medium
 
 **Categoría:** Reliability / Maintainability
 
@@ -38,7 +38,7 @@ Este prop controla la navegación entre pantallas; si no se pasa correctamente, 
 
 **Archivo:** frontend/src/App.js
 
-**Severidad:** Critical
+**Severidad:** High
 
 **Categoría:** Maintainability
 
