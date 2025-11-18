@@ -133,6 +133,14 @@ const volverInicio = () => setPagina("inicio");
 
 ## Resultados de la re-inspección
 
-Tras aplicar las correcciones, se ejecutó una nueva inspección con SonarCloud.
-Los dos issues seleccionados desaparecieron, validando que las correcciones fueron efectivas.
+Tras aplicar las correcciones se ejecutó una segunda inspección.
+Los issues desaparecieron y SonarCloud confirmó una mejora en la mantenibilidad del proyecto.
+
+
+
+Resultado:
+- 0 issues en los componentes corregidos
+- mayor claridad en la navegación
+- menor duplicación de código
+- complejidad cognitiva por debajo del umbral permitido
 
