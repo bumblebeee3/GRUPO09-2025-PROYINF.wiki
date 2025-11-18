@@ -19,9 +19,11 @@ A continuación se describen los dos quality issues seleccionados, junto a su ca
 
 ### Quality Issue 1 — Falta de validación del prop volver en AlumnosPage.js
 
-**Archivo**: frontend/src/AlumnosPage.js
-**Severidad**: Major
-**Categoría**: Reliability / Maintainability
+**Archivo:** frontend/src/AlumnosPage.js
+
+**Severidad:** Major
+
+**Categoría:** Reliability / Maintainability
 
 SonarQube detectó que el componente recibe el prop volver sin validar su tipo mediante PropTypes.
 El mensaje reportado fue:
@@ -32,9 +34,17 @@ El mensaje reportado fue:
 Este prop controla la navegación entre pantallas; si no se pasa correctamente, un llamado como volver() provocaría un error en tiempo de ejecución, afectando la confiabilidad del sistema.
 
 
-## Quality Issue 2 — Complejidad Cognitiva elevada en la función App() (Maintainability)
+### Quality Issue 2 — Complejidad Cognitiva elevada en la función App() (Maintainability)
 
-SonarQube identificó un segundo quality issue crítico en el archivo frontend/src/App.js, indicando que la función principal del componente excede el límite recomendado de complejidad cognitiva. El mensaje entregado por la herramienta fue:
+**Archivo:** frontend/src/App.js
+
+**Severidad:** Critical
+
+**Categoría:** Maintainability
+
+Este componente maneja login, registro, roles y navegación interna utilizando múltiples condiciones encadenadas (if (pagina === "...")), lo que lo convierte en una función difícil de entender y mantener.
+
+SonarQube reportó:
 
 ```
 Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allowed
@@ -49,12 +59,18 @@ Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allo
 ---
 
 ## Recomendaciones para la mejora del código
+ *(Justificación técnica según SonarQube)*
 
-SonarCloud entrega recomendaciones explícitas para abordar estos problemas, las cuales fueron consideradas en la corrección:
+### Recomendación para Issue 1 — Validación de props
 
-### Para el issue 1 — Validación de props (volver)
+SonarQube recomienda validar explícitamente los props en React mediante PropTypes.
+Ejemplo de la documentación oficial:
 
-Sonar recomienda declarar todos los props y sus tipos mediante PropTypes, antes de utilizar el componente. Esto previene errores de ejecución y hace más claro el contrato del componente.
+<img width="1091" height="451" alt="image" src="https://github.com/user-attachments/assets/35fb649b-d8f9-4c84-869e-783583f39265" />
+<img width="1077" height="487" alt="image" src="https://github.com/user-attachments/assets/399fe00d-86b0-4d2e-b8a5-599a3ea65f03" />
 
-<img width="1097" height="657" alt="image" src="https://github.com/user-attachments/assets/42282917-77d3-4df8-bc7b-d3bf649ac307" />
+Aplicado a nuestro proyecto, volver debe declararse como función obligatoria para evitar fallos cuando se invoque.
+
+### Recomendación para Issue 2 — Reducción de complejidad cognitiva
+
 
