@@ -2,7 +2,7 @@ En esta sección dejamos consolidado todo el trabajo realizado para la entrega d
 
 ### Nueva escala de Story Points y reestimación de las HU
 
-En esta sección definimos una nueva escala de Story Points tal como se pedía, se justificó dicha elección y además se reestimaron los SP para cada una de las historias de usuario definidas a lo largo del semestre, con sus respectivas justificaciones. [Ver](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki)
+En esta sección definimos una nueva escala de Story Points tal como se pedía, se justificó dicha elección y además se reestimaron los SP para cada una de las historias de usuario definidas a lo largo del semestre, con sus respectivas justificaciones. [Ver](https://github.com/bumblebeee3/GRUPO09-2025-PROYINF/wiki/Nueva-escala-de-Story-Points-y-reestimaci%C3%B3n-de-las-HU)
 
 ---
 
