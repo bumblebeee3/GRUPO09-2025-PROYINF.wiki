@@ -73,4 +73,22 @@ Aplicado a nuestro proyecto, volver debe declararse como función obligatoria pa
 
 ### Recomendación para Issue 2 — Reducción de complejidad cognitiva
 
+SonarQube sugiere:
+
+- dividir funciones grandes en funciones más pequeñas
+
+- extraer condiciones complejas a funciones auxiliares
+
+- reducir anidamiento usando early return
+
+- eliminar duplicación de lógica
+
+- nombrar funciones auxiliares para clarificar propósito
+
+En App(), estas recomendaciones son totalmente pertinentes debido a su gran número de rutas, condicionales repetidos y lógica mixta de navegación y presentación.
+
+<img width="1074" height="342" alt="image" src="https://github.com/user-attachments/assets/3233b80d-2050-4d34-bf7d-d71d3f2edad4" />
+
+<img width="1071" height="416" alt="image" src="https://github.com/user-attachments/assets/6b0f8549-a0ae-4c18-8a10-309744ad931b" />
+
 
