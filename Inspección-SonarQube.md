@@ -91,4 +91,34 @@ En App(), estas recomendaciones son totalmente pertinentes debido a su gran núm
 
 <img width="1071" height="416" alt="image" src="https://github.com/user-attachments/assets/6b0f8549-a0ae-4c18-8a10-309744ad931b" />
 
+## Corrección de código
+
+*(Solución implementada para cada issue)*
+
+### Corrección Issue 1 — Validación del prop volver
+
+```
+import PropTypes from "prop-types";
+
+AlumnosPage.propTypes = {
+  volver: PropTypes.func.isRequired,
+};
+```
+Esto garantiza que volver será siempre una función válida, evitando fallos de ejecución.
+
+<img width="1503" height="608" alt="image" src="https://github.com/user-attachments/assets/faa17f3a-0407-49bb-bef4-5c43146d22b6" />
+
+
+### Corrección Issue 2 — Reducción de la complejidad cognitiva en App()
+
+Cambios aplicados:
+- Se creó una función auxiliar:
+````
+const volverInicio = () => setPagina("inicio");
+````
+
+## Resultados de la re-inspección
+
+Tras aplicar las correcciones, se ejecutó una nueva inspección con SonarCloud.
+Los dos issues seleccionados desaparecieron, validando que las correcciones fueron efectivas.
 
