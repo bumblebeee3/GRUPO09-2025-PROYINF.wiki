@@ -126,17 +126,22 @@ Esto garantiza que volver será siempre una función válida, evitando fallos de
 ### Corrección Issue 2 — Reducción de la complejidad cognitiva en App()
 
 Cambios aplicados:
-- Se creó una función auxiliar:
-````
-const volverInicio = () => setPagina("inicio");
-````
+
+<img width="1569" height="583" alt="image" src="https://github.com/user-attachments/assets/5b7b9bb4-8273-4e67-8822-190749755ac2" />
+
+
+- Centralización de navegación en un diccionario (paginaComponents)
+- Eliminación de duplicación de callbacks
+- Creación de funciones auxiliares (volverInicio)
+- Menor cantidad de decisiones lógicas
+- Código más claro y mantenible
 
 ## Resultados de la re-inspección
 
 Tras aplicar las correcciones se ejecutó una segunda inspección.
 Los issues desaparecieron y SonarCloud confirmó una mejora en la mantenibilidad del proyecto.
 
-
+<img width="1415" height="437" alt="image" src="https://github.com/user-attachments/assets/1844a8a5-aaee-4e4a-90d7-525db479ce7a" />
 
 Resultado:
 - 0 issues en los componentes corregidos
