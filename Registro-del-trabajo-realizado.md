@@ -7,7 +7,7 @@ A continuación se muestra un registro del trabajo realizado desde el **Hito 3**
 | Bastian Torres   | 18-11-2025       |  | Análisis de recomendaciones de SonarQube y redacción de cómo serán abordadas según la pauta.                        | 0.6 hrs          | Hito 5        |
 | Bastian Torres   | 18-11-2025       |     | Corrección de los dos quality issues identificados (PropTypes y complejidad cognitiva) e incorporación al proyecto. | 1.2 hrs          | Hito 5        |
 | Bastian Torres   | 18-11-2025       |   | Re-inspección del código corregido y documentación de resultados finales en `inspections/`.                          | 0.7 hrs          | Hito 5        |
-| Bastián Torres   | 18-11-2025       |   | Diseño del plan de pruebas de carga con JMeter, incluyendo tres pruebas definidas para el hito.                     | 1.0 hrs          | Hito 5        |
+| Bastian Torres   | 18-11-2025       |   | Diseño del plan de pruebas de carga con JMeter, incluyendo tres pruebas definidas para el hito.                     | 1.0 hrs          | Hito 5        |
 | Bastian Torres   | 18-11-2025       |     | Ejecución de la prueba principal, exportación del Response Time Graph y guardado en `loadtests/`.                   | 0.7 hrs          | Hito 5        |
 | Francisco Espinosa  | 18-11-2025       |   | Redacción de explicación del resultado esperado y análisis de por qué se alcanza o no durante las pruebas.           | 0.8 hrs          | Hito 5        |
 | Jorge Ríos   | 18-11-2025       |      | Re-estimación de Story Points según la nueva escala definida para el hito.                                          | 0.5 hrs          | Hito 5        |
