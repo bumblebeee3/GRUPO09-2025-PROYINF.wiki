@@ -14,7 +14,7 @@ En esta sección se trabajó con la herramienta de inspección SonarQube, detect
 
 ### Pruebas de carga realizadas con el software de Apache JMeter
 
-En esta sección se hizo uso de JMeter para simular pruebas de carga a nuestro sistema, en donde evaluamos el rendimiento basado principalmente en los tiempos de respuestas (Response Time) obtenido para cada escenario simulado. [Ver](https://github.com/frkalejandro/GRUPO09-2025-PROYINF/wiki)
+En esta sección se hizo uso de JMeter para simular pruebas de carga a nuestro sistema, en donde evaluamos el rendimiento basado principalmente en los tiempos de respuestas (Response Time) obtenido para cada escenario simulado. [Ver](https://github.com/bumblebeee3/GRUPO09-2025-PROYINF/wiki/Pruebas-de-Carga-(JMeter))
 
 ---
 
